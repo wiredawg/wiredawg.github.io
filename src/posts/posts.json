@@ -1,0 +1,9 @@
+const markdownIt = require('markdown-it');
+
+module.exports = {
+  eleventyComputed: {
+    permalink: (data) => \`/\${data.page.fileSlug}/\`,
+  },
+  tags: ['posts'],
+  layout: 'layouts/post.jsx'
+};

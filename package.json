@@ -1,0 +1,30 @@
+{
+  "name": "wiredawg.github.io",
+  "version": "1.0.0",
+  "description": "This is very simple static site where all of the posts in the `_posts` directory are appended to a list of posts in the index.html file.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wiredawg/wiredawg.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wiredawg/wiredawg.github.io/issues"
+  },
+  "homepage": "https://github.com/wiredawg/wiredawg.github.io#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@11ty/eleventy-plugin-bundle": "^3.0.7",
+    "@11ty/eleventy-plugin-vite": "^7.0.0",
+    "@11ty/eleventy-plugin-webc": "^0.11.2",
+    "@vitejs/plugin-react": "^5.0.2",
+    "markdown-it": "^14.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
